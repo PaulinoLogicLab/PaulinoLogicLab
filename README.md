@@ -2,7 +2,7 @@
 
 # Emanuelle Gonçalves Paulino
 
-**QA & Quality Engineering • Test Automation • Hardware Quality (Radar / NPI) • Eletrônica Aplicada**
+**QA & Quality Engineering • Hardware Quality & NPI • Test Automation • Eletrônica Aplicada**
 
 Vitória da Conquista – BA, Brasil · Aberta a trabalho remoto e times distribuídos
 
@@ -10,43 +10,64 @@ Vitória da Conquista – BA, Brasil · Aberta a trabalho remoto e times distrib
 [![Email](https://img.shields.io/badge/Email-emanuellegp.eng@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:emanuellegp.eng@gmail.com)
 [![Lattes](https://img.shields.io/badge/Lattes-CNPq-1F6F8B?style=flat-square)](http://lattes.cnpq.br/6259306825056540)
 
+[Resumo profissional](#resumo-profissional) · [Experiência](#experiência-profissional) · [Impacto](#impacto-em-números) · [English summary](#english-summary)
+
 </div>
 
 ---
 
-## Sobre mim
+## Resumo profissional
 
-Sou analista de QA e engenheira em formação, com **mais de dois anos de experiência** em qualidade de software e hardware. Atuo desde a análise de requisitos, riscos e critérios de aceite até a decisão de release, com experiência em **7 produtos**, **1.000+ casos catalogados**, **600+ executados** e **176 defeitos registrados** — **48 corrigidos e validados antes da release**.
+Analista de QA com **mais de dois anos de experiência** e atuação transversal entre qualidade de software, qualidade de hardware/NPI e eletrônica aplicada. Atuo como **referência técnica em QA** e **responsável técnica pelo planejamento da qualidade** da linha de montagem do radar **TVK-100 SMART**, conduzindo decisões de liberação baseadas em evidências em **7 produtos**.
 
-Na frente de **qualidade de hardware e NPI**, conduzo o planejamento da qualidade para implantação de linha de montagem de radar: **4 bancadas**, **8 estados de item**, **51 verificações de aceite**, **10 indicadores de qualidade** e **12 riscos** com ação preventiva.
-
-Na **TIVIC**, além de qualidade e NPI, também atuo com **eletrônica aplicada**, incluindo **dimensionamento e projeto de painéis de LED**. Em projetos autorais, desenvolvo com **microcontroladores** (ESP, Raspberry Pi Pico e outras plataformas) e crio **sistemas e ferramentas próprias** que apoiam meu trabalho diário — além dos sistemas em que atuei na empresa.
+Arquitetei suítes e pipelines de automação com **Playwright, Robot Framework, Appium, k6 e OWASP ZAP**, integrados ao **GitHub Actions**, e mantenho rastreabilidade entre requisitos, casos, evidências e defeitos. Também desenvolvo sistemas e ferramentas próprias que apoiam meu trabalho diário e atuo em eletrônica aplicada — **painéis de LED na TIVIC** e **microcontroladores para automação residencial e industrial em projetos autorais**.
 
 - 🌎 **Idiomas:** Português nativo · Inglês com leitura e escrita avançadas e conversação intermediária · Espanhol e Italiano básicos
-- 🎯 **Interesses:** qualidade de software, automação de testes, qualidade de hardware, radar/defesa, NPI, eletrônica aplicada, painéis de LED e microcontroladores
-- 🤝 **Atuação:** colaboração com Desenvolvimento, Produto e Engenharia; mentoria de profissionais em início de carreira
+- 🎯 **Foco:** estratégia de testes, decisão de release, automação em CI/CD, qualidade de hardware/NPI, radar/defesa e melhoria contínua
+- 🤝 **Colaboração:** interface com Desenvolvimento, Produto e Engenharia; apoio e mentoria de profissionais em início de carreira
 
-## Em que atuo
+## Experiência profissional
 
-| Frente | O que faço |
+### TIVIC | Analista de Qualidade (QA) e Processos (NPI)
+**jul. 2024 – atual · Vitória da Conquista – BA**
+
+- **Referência técnica em QA e qualidade:** conduzo o ciclo de qualidade de **7 produtos** — da análise de requisitos, riscos e critérios de aceite à decisão de release — com **1.000+ casos catalogados**, **600+ executados**, **176 defeitos registrados** e **48 correções validadas** antes da liberação, sendo **15+ de severidade alta ou crítica**.
+- **Responsável técnica pelo planejamento da qualidade da linha de montagem do radar TVK-100 SMART:** estruturei **4 bancadas**, **8 estados padronizados de item**, **6 pontos de controle de montagem** e **9 fases** com critérios de encerramento; defini **51 verificações de aceite**, **10 indicadores de qualidade**, **12 riscos** com ação preventiva e especifiquei **38 instrumentos e equipamentos**.
+- **Arquitetura de automação e CI/CD:** arquitetei a suíte E2E com **53 specs em Playwright + TypeScript** refatorados para Page Objects, **61 specs de API** em stack efêmera (Docker, Testcontainers e WireMock), **53 casos mobile em Appium + Python**, **49 casos Robot Framework** e **3 pipelines no GitHub Actions** (E2E, k6 e OWASP ZAP).
+- **Decisões de release baseadas em evidências:** padronizei o parecer de liberação (aprovado, aprovado com ressalva ou reprovado), relatório de conformidade e relatório de lacunas; conduzi bloqueios fundamentados, como a reprovação de APK com três rascunhos migrados inacessíveis e o bloqueio de liberação até a correção de falha que impedia finalizar o turno.
+- **Qualidade preventiva e investigação:** antecipei **20+ defeitos por análise estática de código** antes da execução manual, documentei **17 falhas de validação de entrada** em APIs REST com request/response e descartei **3 falsos positivos** da própria automação antes de gerar retrabalho.
+- **Eletrônica aplicada na TIVIC:** além de QA e NPI, atuo com eletrônica, incluindo **dimensionamento e projeto de painéis de LED**.
+
+### TIVIC | Estagiária de Desenvolvimento e Testes
+**abr. 2024 – jul. 2024 · Vitória da Conquista – BA**
+
+- Apoiei a validação de aplicações Node.js e AngularJS, com documentação técnica e verificação de comportamento.
+- Participei de testes de software embarcado e integração hardware/software, apoiando diagnóstico e registro de evidências.
+
+## Impacto em números
+
+| Frente | Resultado |
 |---|---|
-| **Qualidade de software** | Plano e desenho de testes; testes funcionais, regressivos, smoke, exploratórios, de aceite e baseados em risco; matriz de rastreabilidade; gestão de defeitos; parecer de liberação baseado em evidências |
-| **Automação de testes** | Playwright + TypeScript com Page Objects; Appium + Python; Robot Framework; Karate Framework; pytest; Cypress; Selenium WebDriver/Grid |
-| **API, dados e performance** | Postman, Bruno, Insomnia e Swagger/OpenAPI; SQL em PostgreSQL e SQLite; análise de logs; k6; OWASP ZAP; acessibilidade WCAG |
-| **Qualidade de hardware / NPI** | Planejamento da qualidade, critérios de aceite, indicadores, análise de risco, tratamento de não conformidades, instrumentação e documentação técnica |
-| **Eletrônica aplicada (TIVIC)** | Dimensionamento e projeto de painéis de LED e atuação ampla em eletrônica — atividade que faço na empresa além de qualidade e NPI |
-| **Microcontroladores (projetos autorais)** | Projetos com ESP, Raspberry Pi Pico e outras plataformas |
-| **Sistemas e ferramentas próprias** | Desenvolvimento de sistemas que apoiam meu trabalho diário em engenharia, qualidade e automação, além dos sistemas em que atuei na empresa |
-| **IA aplicada a QA** | Agentes de QA com base em ISTQB CTFL 4.0 e CTAL-TAE 2.0, com revisão crítica, critérios de saída e limites explícitos |
+| **Qualidade de software** | 7 produtos · 1.000+ casos catalogados · 600+ executados · 176 defeitos · 48 corrigidos e validados antes da release · 15+ de severidade alta ou crítica |
+| **Radar TVK-100 SMART** | Planejamento da qualidade de 4 bancadas · 51 verificações de aceite · 10 indicadores de qualidade · 12 riscos · 38 instrumentos especificados |
+| **Rastreabilidade** | 55 requisitos → 133 casos rastreados → 622 relatórios de execução versionados como evidência por caso |
+| **Automação e performance** | 53 specs E2E Playwright · 61 specs de API em stack efêmera · 53 casos mobile Appium · 49 casos Robot Framework · k6 com 436 requisições, 0% de falha e p95 de 77,5 ms |
+| **Prevenção e análise** | 20+ defeitos antecipados por análise estática · 17 falhas de validação de entrada documentadas em APIs REST · 3 falsos positivos descartados |
+
+## Liderança técnica e colaboração
+
+- **Referência técnica em QA:** apoio profissionais em início de carreira, dissemino boas práticas e mantenho padronização de evidências, relatórios e critérios de aceite junto a Desenvolvimento, Produto e Engenharia.
+- **Ownership de processos:** criei e padronizei artefatos de decisão de release (parecer executivo, relatório de conformidade, relatório de lacunas, matriz de rastreabilidade e evidência por caso).
+- **Qualidade assistida por IA:** defini **6 agentes de QA com base ISTQB** (CTFL 4.0 e CTAL-TAE 2.0), validados com **18 respostas documentais e 6 repetições** em sessões independentes, com revisão crítica, critérios de saída e limites explícitos.
 
 ## Eletrônica aplicada e projetos autorais
 
 - **Painéis de LED (TIVIC):** dimensionamento e projeto de painéis de LED — atividade que desempenho na empresa além da qualidade e NPI.
 - **Eletrônica aplicada (TIVIC):** atuação em diferentes frentes de eletrônica, integração hardware/software, instrumentação e documentação técnica.
-- **Microcontroladores (projetos autorais):** projetos com ESP, Raspberry Pi Pico e outras plataformas.
+- **Microcontroladores (projetos autorais):** projetos de automação residencial e industrial com ESP, Raspberry Pi Pico e outras plataformas.
 - **Sistemas e ferramentas próprias (projetos autorais):** desenvolvimento de sistemas que apoiam meu trabalho diário em engenharia, qualidade e automação, além dos sistemas em que atuei na empresa.
 
-## Projetos em destaque
+## Projetos públicos em destaque
 
 ### 🧪 POS QA Lab — Robot Framework + Python
 
@@ -124,9 +145,8 @@ MVP omnichannel de pedidos e pagamentos com arquitetura modular, transactional o
 
 ---
 
-<details>
-<summary><strong>English summary</strong></summary>
+## English summary
 
-QA Analyst and Electrical Engineering student with 2+ years of experience across software quality and hardware quality/NPI. Works from requirements, acceptance criteria and risk analysis through test planning, execution, defect management and evidence-based release decisions: 7 products, 1,000+ test cases catalogued, 600+ executed, 176 defects logged and 48 fixes validated before release. Hands-on with Playwright + TypeScript, Appium + Python, Robot Framework, API testing (Postman, Bruno, Swagger/OpenAPI), SQL (PostgreSQL/SQLite), k6 load testing and OWASP ZAP in GitHub Actions pipelines. Hardware quality experience includes production-line quality planning for radar assembly: 4 benches, 51 acceptance checks, 10 quality indicators, 12 risks and 38 instruments specified. At TIVIC, alongside quality and NPI, also works with applied electronics, including LED panel sizing and design. On personal projects, develops with microcontrollers (ESP, Raspberry Pi Pico and others) and builds systems and tools that support daily engineering and QA work beyond company systems. English: advanced reading and writing, intermediate speaking.
+QA Analyst with 2+ years of experience across software quality, hardware quality/NPI and applied electronics. Acts as a technical QA reference and as the technical owner of quality planning for the TVK-100 SMART radar assembly line — 4 benches, 51 acceptance checks, 10 quality indicators, 12 risks and 38 instruments specified — while leading evidence-based release decisions across 7 products (1,000+ test cases catalogued, 600+ executed, 176 defects logged, 48 fixes validated before release).
 
-</details>
+Architected automation suites and CI pipelines with Playwright + TypeScript (53 E2E specs), Robot Framework (49 cases), Appium + Python (53 mobile cases), ephemeral API stacks (61 specs, Docker/Testcontainers/WireMock), k6 load tests (436 requests, 0% failures, p95 of 77.5 ms) and OWASP ZAP across 3 GitHub Actions pipelines. Strengthened preventive quality with 20+ defects anticipated through static analysis, 17 API input-validation failures documented with request/response evidence, and 3 automation false positives discarded before rework. Also works with applied electronics — LED panel sizing and design at TIVIC — and develops microcontroller projects (ESP, Raspberry Pi Pico and others) for home and industrial automation, plus independent systems and tools that support daily engineering and QA work. English: advanced reading and writing, intermediate speaking.
